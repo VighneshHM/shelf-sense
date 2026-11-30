@@ -10,7 +10,7 @@ license = "LicenseRef-ShelfSense"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
-  "fastapi==0.162.0",
+  "fastapi==0.165.0",
   "uvicorn==0.54.0",
   "SQLAlchemy==2.1.8",
   "alembic==1.20.1",
