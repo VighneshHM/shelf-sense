@@ -34,3 +34,12 @@ names, card numbers or contact details.
 - Messages shown to library staff say what happened and what to do next, in plain words.
 - Every device or outside service goes behind an interface with a mock, never called directly.
 - A dependency is added only through the hashed lock files, with its licence checked (`docs/third-party-licences.md`).
+
+## Dependency updates
+
+Dependabot opens one grouped pull request a month for Python packages and one for GitHub Actions. Dependabot edits
+`pyproject.toml` only, so for a Python update also update the hashed pins in `requirements.lock` and `requirements-dev.lock`
+(every file hash from PyPI, see the header of each file), then run `python scripts/sbom_lock.py` and
+`python scripts/gen_docs.py`, and make sure `pip-audit -r requirements.lock --no-deps --disable-pip` (and the dev lock) is
+clean. Updates to GitHub Actions only touch workflow files and merge automatically once CI passes, when the repository
+has auto-merge enabled.

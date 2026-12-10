@@ -1,0 +1,32 @@
+name: Dependabot auto-merge
+
+# Turns on auto-merge for Dependabot pull requests that only change GitHub Actions workflow files (minor and patch
+# versions). The pull request then merges by itself once the required checks pass, if the repository allows it
+# (Settings > General > "Allow auto-merge", and a branch rule on main that requires the CI checks).
+#
+# Python dependency pull requests are deliberately NOT merged automatically: Dependabot edits pyproject.toml but not the
+# hashed lock files that CI installs from, so merging one unchanged would leave the lock files on the old versions.
+
+on: pull_request
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  automerge:
+    name: Enable auto-merge for GitHub Actions updates
+    runs-on: ubuntu-latest
+    if: github.event.pull_request.user.login == 'dependabot[bot]' && github.repository == 'VighneshHM/shelf-sense'
+    steps:
+      - name: Read what Dependabot is updating
+        id: meta
+        uses: dependabot/fetch-metadata@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Enable auto-merge (squash)
+        if: steps.meta.outputs.package-ecosystem == 'github_actions' && steps.meta.outputs.update-type != 'version-update:semver-major'
+        run: gh pr merge --auto --squash "$PR_URL"
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

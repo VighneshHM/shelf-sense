@@ -18,7 +18,7 @@ Redistribution and offline-use obligations: `docs/deployment.md`, section *Redis
 | anyio | 4.15.1 | runtime | MIT | ok |
 | click | 8.5.0 | runtime | BSD-3-Clause | ok |
 | et-xmlfile | 2.0.0 | runtime | MIT License | ok |
-| fastapi | 0.162.0 | runtime | MIT | ok |
+| fastapi | 0.165.1 | runtime | MIT | ok |
 | h11 | 0.16.0 | runtime | MIT License | ok |
 | idna | 3.20 | runtime | BSD-3-Clause | ok |
 | jinja2 | 3.1.6 | runtime | BSD License | ok |
@@ -28,12 +28,12 @@ Redistribution and offline-use obligations: `docs/deployment.md`, section *Redis
 | opentelemetry-api | 1.45.2 | runtime | Apache-2.0 | ok |
 | pydantic | 2.13.5 | runtime | MIT | ok |
 | pydantic-core | 2.46.5 | runtime | MIT | ok |
-| python-multipart | 0.0.33 | runtime | Apache-2.0 | ok |
-| sqlalchemy | 2.1.8 | runtime | MIT | ok |
+| python-multipart | 0.0.34 | runtime | Apache-2.0 | ok |
+| sqlalchemy | 2.1.9 | runtime | MIT | ok |
 | starlette | 1.7.0 | runtime | BSD-3-Clause | ok |
 | typing-extensions | 4.16.0 | runtime | PSF-2.0 | ok |
 | typing-inspection | 0.4.4 | runtime | MIT | ok |
-| uvicorn | 0.54.0 | runtime | BSD-3-Clause | ok |
+| uvicorn | 0.55.0 | runtime | BSD-3-Clause | ok |
 | ast-serialize | 0.12.1 | development | MIT | ok |
 | certifi | 2026.10.19 | development | Mozilla Public License 2.0 (MPL 2.0) | ok, not shipped |
 | cffi | 2.1.1 | development | MIT-0 | ok |
@@ -53,5 +53,5 @@ Redistribution and offline-use obligations: `docs/deployment.md`, section *Redis
 | pygments | 2.21.0 | development | BSD-2-Clause | ok |
 | pytest | 9.2.0 | development | MIT | ok |
 | pytest-xdist | 3.8.0 | development | MIT | ok |
-| ruff | 0.17.4 | development | MIT | ok |
+| ruff | 0.17.6 | development | MIT | ok |
 | setuptools | 84.2.1 | build | MIT | ok |

@@ -1,11 +1,23 @@
 version: 2
 updates:
+  # Python packages: one grouped pull request a month. Security fixes are not held back by the schedule.
+  # Dependabot edits pyproject.toml only, so a maintainer also updates the hashed lock files
+  # (requirements.lock, requirements-dev.lock) and regenerates the SBOM before merging: see CONTRIBUTING.md.
   - package-ecosystem: pip
     directory: "/"
     schedule:
-      interval: weekly
-    open-pull-requests-limit: 5
+      interval: monthly
+    open-pull-requests-limit: 3
+    groups:
+      python-dependencies:
+        patterns: ["*"]
+
+  # GitHub Actions: one grouped pull request a month. These touch workflow files only, so they can merge
+  # automatically once CI passes (.github/workflows/dependabot-automerge.yml).
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
-      interval: weekly
+      interval: monthly
+    groups:
+      github-actions:
+        patterns: ["*"]
