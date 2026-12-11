@@ -196,8 +196,8 @@ library system are simulated. The SIP2 client has been tested against its own si
 specification, not against a vendor system; NCIP is not implemented. What a live site would still need is listed in
 [`docs/remaining-work.md`](docs/remaining-work.md).
 
-Built by [Vighnesh Haresh Madani](https://github.com/VighneshHM), with an AI pair-programming assistant; every design was
-reviewed and approved before it was built ([`docs/decisions.md`](docs/decisions.md)).
+Built by [Vighnesh Haresh Madani](https://github.com/VighneshHM) with [Claude](https://claude.com/claude-code) (Anthropic's AI
+coding assistant) as a pair-programming partner; every design was reviewed and approved before it was built ([`docs/decisions.md`](docs/decisions.md)).
 
 ## Licence and contributing
 
