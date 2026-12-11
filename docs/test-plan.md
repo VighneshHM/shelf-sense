@@ -72,9 +72,9 @@ number of tests, and the test names); `tests/test_docs.py` fails if it is stale 
 | `test_sip2_codec.py` | 70 | FR03: SIP2 message encoding and decoding, checksum, sequence, limits, hostile and fuzzed input |
 | `test_sip2.py` | 62 | FR03/AC03: SIP2 client and connector against the simulator over a real socket, including the web API end to end; lost, dropped and damaged answers; verify-before-resend; error mapping; configuration and password handling |
 | `test_security_ops.py`, `test_config.py` | 13, 9 | NFR02/NFR03/NFR06: masking, headers, HTTPS, doctor, configuration, NUL text and loose numbers refused |
-| `test_ui_assets.py`, `test_docs.py` | 32, 11 | page assets and scripts, generated documents, SBOM and licence inventory, hashed lock files, pinned build backend, redistribution notes, stage timeline, sample reports, deliverables present |
+| `test_ui_assets.py`, `test_docs.py` | 32, 12 | page assets and scripts, generated documents, SBOM and licence inventory, hashed lock files, pinned build backend, redistribution notes, stage timeline, sample reports, deliverables present |
 
-Total: 864 test cases (some are parametrised).
+Total: 865 test cases (some are parametrised).
 
 ## 7. Manual scenarios
 

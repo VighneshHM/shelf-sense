@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/VighneshHM/shelf-sense/actions/workflows/ci.yml/badge.svg)](https://github.com/VighneshHM/shelf-sense/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.12%20%7C%203.13-blue)
-![Tests](https://img.shields.io/badge/tests-864%20passing-brightgreen)
+![Tests](https://img.shields.io/badge/tests-865%20passing-brightgreen)
 [![Licence: source-available](https://img.shields.io/badge/licence-source--available-orange)](LICENSE)
 
 **RFID for the library system a library already runs.** ShelfSense is an add-on that sits beside an existing integrated
@@ -26,7 +26,7 @@ tested, without any hardware.
   erase), a public-catalogue kiosk mode, and signed, verified update packages.
 - **Offline delivery.** An Ed25519-signed package installs, updates (backup, rehearsal on a copy, then switch) and rolls back
   with no internet, proven by an automated run with the network blocked.
-- **Quality.** 864 automated tests, each tagged with the requirement it proves; ruff, mypy and a dependency audit in CI on
+- **Quality.** 865 automated tests, each tagged with the requirement it proves; ruff, mypy and a dependency audit in CI on
   Windows and Linux.
 
 **Stack:** Python 3.12+, FastAPI, SQLAlchemy 2 and Alembic on SQLite (WAL, FTS5 full-text search), Jinja2 server-rendered
@@ -139,7 +139,7 @@ The same checks as CI:
 python -m ruff format --check .      # formatting
 python -m ruff check .               # lint and static analysis, including the Bandit security rules
 python -m mypy                       # type check
-python -m pytest -n auto             # 864 tests in parallel, on real migrated databases
+python -m pytest -n auto             # 865 tests in parallel, on real migrated databases
 python scripts/lifecycle_demo.py     # real offline install, update and rollback with the network blocked
 ```
 
