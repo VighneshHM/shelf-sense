@@ -18,7 +18,7 @@ Redistribution and offline-use obligations: `docs/deployment.md`, section *Redis
 | anyio | 4.15.1 | runtime | MIT | ok |
 | click | 8.5.0 | runtime | BSD-3-Clause | ok |
 | et-xmlfile | 2.0.0 | runtime | MIT License | ok |
-| fastapi | 0.165.1 | runtime | MIT | ok |
+| fastapi | 0.165.2 | runtime | MIT | ok |
 | h11 | 0.16.0 | runtime | MIT License | ok |
 | idna | 3.20 | runtime | BSD-3-Clause | ok |
 | jinja2 | 3.1.6 | runtime | BSD License | ok |
@@ -29,19 +29,19 @@ Redistribution and offline-use obligations: `docs/deployment.md`, section *Redis
 | pydantic | 2.13.5 | runtime | MIT | ok |
 | pydantic-core | 2.46.5 | runtime | MIT | ok |
 | python-multipart | 0.0.34 | runtime | Apache-2.0 | ok |
-| sqlalchemy | 2.1.9 | runtime | MIT | ok |
+| sqlalchemy | 2.1.10 | runtime | MIT | ok |
 | starlette | 1.7.0 | runtime | BSD-3-Clause | ok |
 | typing-extensions | 4.16.0 | runtime | PSF-2.0 | ok |
 | typing-inspection | 0.4.4 | runtime | MIT | ok |
-| uvicorn | 0.55.0 | runtime | BSD-3-Clause | ok |
+| uvicorn | 0.56.0 | runtime | BSD-3-Clause | ok |
 | ast-serialize | 0.12.1 | development | MIT | ok |
 | certifi | 2026.10.19 | development | Mozilla Public License 2.0 (MPL 2.0) | ok, not shipped |
 | cffi | 2.1.1 | development | MIT-0 | ok |
 | colorama | 0.4.6 | development | BSD License | ok |
-| cryptography | 50.0.2 | development | Apache-2.0 OR BSD-3-Clause | ok |
+| cryptography | 51.0.1 | development | Apache-2.0 OR BSD-3-Clause | ok |
 | execnet | 2.1.2 | development | MIT | ok |
 | httpcore | 1.0.9 | development | BSD-3-Clause | ok |
-| httpx | 0.28.1 | development | BSD License | ok |
+| httpx | 0.29.0 | development | BSD-3-Clause | ok |
 | iniconfig | 2.3.0 | development | MIT | ok |
 | librt | 0.16.0 | development | MIT | ok |
 | mypy | 2.4.1 | development | MIT | ok |

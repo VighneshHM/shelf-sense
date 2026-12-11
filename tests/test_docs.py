@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 import subprocess
 import sys
+import tomllib
 from pathlib import Path
 
 import pytest
@@ -97,6 +98,25 @@ def test_the_sbom_and_the_licence_inventory_list_every_pinned_package():
 def test_the_build_backend_is_pinned():
     dev = (ROOT / "requirements-dev.lock").read_text(encoding="utf-8")
     assert "\nsetuptools==" in dev, "pyproject.toml [build-system] needs setuptools: pin it in requirements-dev.lock"
+
+
+def test_project_dependency_pins_match_the_hashed_lock_files():
+    project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]
+    for declarations, lock in (
+        (project["dependencies"], "requirements.lock"),
+        (project["optional-dependencies"]["dev"], "requirements-dev.lock"),
+    ):
+        expected = {}
+        for requirement in declarations:
+            match = re.fullmatch(r"([A-Za-z0-9_.-]+)==(.+)", requirement)
+            assert match, f"{requirement} is not an exact pin"
+            expected[re.sub(r"[-_.]+", "-", match.group(1)).lower()] = match.group(2)
+        actual = {
+            re.sub(r"[-_.]+", "-", match.group(1)).lower(): match.group(2)
+            for line in (ROOT / lock).read_text(encoding="utf-8").splitlines()
+            if (match := re.match(r"^([A-Za-z0-9_.-]+)==([^\s\\]+)", line))
+        }
+        assert {name: actual.get(name) for name in expected} == expected, f"{lock} does not match pyproject.toml"
 
 
 @pytest.mark.req("NFR04")
